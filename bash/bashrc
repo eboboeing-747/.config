@@ -99,3 +99,13 @@ inetmh() {
 
     unset -f toggle
 }
+
+mkcd() {
+    if (( "$#" != 1 )); then
+        echo -e "arguments not understood;\nusage: mkcd <dirname>"
+        return 1
+    fi
+
+    mkdir -p "${1}"
+    cd "${1}"
+}
