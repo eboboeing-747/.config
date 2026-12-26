@@ -32,3 +32,5 @@
 !git/**
 !lsd
 !lsd/**
+!vscode
+!vscode/**
